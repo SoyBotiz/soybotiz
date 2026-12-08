@@ -24,12 +24,6 @@ hoy    Agentes que no duermen.
 `PHP` · `Laravel` · `Python` · `.NET` · `C#` · `SQL` · `Vue` · `Node` · `Linux` ·
 servidores propios · modelos locales en hardware propio
 
-**Reglas**
-
-- Una cifra, una fuente.
-- Lo que la pantalla dice es lo que la base guarda.
-- Todo falla cerrado.
-
 ---
 
 <sub>Frontera: la última frontera. 42: la respuesta a todo.</sub>
